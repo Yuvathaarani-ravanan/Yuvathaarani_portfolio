@@ -1,96 +1,592 @@
+
 {% extends 'portfolio/base.html' %}
 {% load static %}
 
 {% block content %}
 
-<section id="about" class="about-frame fade-in">
+<!-- ABOUT ME -->
+
+<section id="about" class="about-frame section-space">
+
+    <div class="section-heading">
+        <span class="section-number">01 / ABOUT ME</span>
+        <h2>A little about me<span>.</span></h2>
+    </div>
+
     <div class="about-container glassy-box">
+
         <div class="about-text">
-            <h2>About Me</h2>
-            <p>
-                I'm a second-year CSE student with a passion for crafting interactive web experiences.
-                I specialize in full-stack development with Python and Django, and I love transforming
-                creative ideas into real-world applications.
-            </p>
-            <p>
-                I'm focused, curious, and always eager to learn and adapt to new challenges in the tech space.
-            </p>
+
+            <span class="small-label">WHO I AM</span>
+
+            <h3>
+                Curious mind.
+                <span>Creative developer.</span>
+            </h3>
+
+            
+<p>
+    I'm Yuvathaarani Ravanan, a final-year Computer Science
+    and Engineering student passionate about Python and
+    Full Stack Development.
+
+    I enjoy building web applications, developing backend
+    functionality, and working with databases. Through my
+    internships and projects, I've gained practical exposure
+    to Python, Django, REST APIs, and database integration.
+</p>
+
+
+            <div class="about-tags">
+                <span>Python Development</span>
+                <span>Full Stack Development</span>
+                <span>Problem Solving</span>
+                <span>Continuous Learning</span>
+            </div>
+
         </div>
+
         <div class="about-image profile-animated">
-            <img src="{% static 'portfolio/image/my profile.jpg' %}" alt="My Profile" class="profile-frame">
+
+            <div class="profile-decoration"></div>
+
+            <img
+                src="{% static 'portfolio/image/my profile.jpg' %}"
+                alt="Yuvathaarani Ravanan"
+                class="profile-frame"
+            >
+
+            <div class="image-caption">
+                <span class="caption-dot"></span>
+                Always learning. Always building.
+            </div>
+
         </div>
+
     </div>
+
 </section>
 
 
-<section id="projects" class="project-section">
-  <div class="project-glass-frame"></div>
-  <h2 class="section-title">Projects</h2>
-    <div class="project-card">
-        <!-- Project 1 -->
-        <div class="card project-card glow-trigger" data-modal="modal1">
-            <h3>🌐 Portfolio Website</h3>
-            <p>Responsive Django-based personal website with animations and modern UI.</p>
-        </div>
-        <!-- Project 2 -->
-   <a href="https://weather-app-1-d3ua.onrender.com" target="_blank" class="project-link">
-  <div class="card project-card glow-trigger" data-modal="modal2">
-      <h3>☁️ Weather App</h3>
-      <p>Live weather info using OpenWeather API, built with Django + JS.</p>
-  </div>
-</a>
-        <!-- Project 3 -->
-        <div class="card project-card glow-trigger" data-modal="modal3">
-            <h3>📋 Task Manager</h3>
-            <p>To-do app with login system, database storage, and progress tracking.</p>
-        </div>
-      </div>
+<!-- SKILLS -->
+
+<section id="skills" class="skills-section section-space">
+
+    <div class="section-heading">
+
+        <span class="section-number">02 / TECHNICAL TOOLKIT</span>
+
+        <h2>Technologies I work with<span>.</span></h2>
+
     </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+
+            <div class="skill-icon">⌘</div>
+
+            <h4>Programming & Web</h4>
+
+            <ul class="skill-list">
+                <li class="skill-item">Python</li>
+                <li class="skill-item">JavaScript</li>
+                <li class="skill-item">HTML5</li>
+                <li class="skill-item">CSS3</li>
+                <li class="skill-item">SQL</li>
+            </ul>
+
+        </div>
+
+        <div class="skill-card">
+
+            <div class="skill-icon">⚙</div>
+
+            <h4>Frameworks & Development</h4>
+
+            <ul class="skill-list">
+                <li class="skill-item">Django</li>
+                <li class="skill-item">Django REST Framework</li>
+                <li class="skill-item">REST API Development</li>
+                <li class="skill-item">CRUD Operations</li>
+            </ul>
+
+        </div>
+
+        <div class="skill-card">
+
+            <div class="skill-icon">▤</div>
+
+            <h4>Databases</h4>
+
+            <ul class="skill-list">
+                <li class="skill-item">PostgreSQL</li>
+                <li class="skill-item">MongoDB</li>
+                <li class="skill-item">MySQL</li>
+            </ul>
+
+        </div>
+
+        <div class="skill-card">
+
+            <div class="skill-icon">⌘</div>
+
+            <h4>Tools & Technologies</h4>
+
+            <ul class="skill-list">
+                <li class="skill-item">Visual Studio Code</li>
+                <li class="skill-item">Git & GitHub</li>
+                <li class="skill-item">Swagger</li>
+                <li class="skill-item">Google Gemini API</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <p class="section-note">
+        Additional project exposure: C#, ASP.NET Core, .NET and SignalR.
+    </p>
+
 </section>
 
-<section id="skills" class="skills-section fade-in">
-  <div class="skills-glass-frame"></div>
-  <h2 class="section-title">Skills</h2>
-  <div class="skills-grid">
-    <div class="skill-card">
-      <h4>Languages</h4>
-      <ul class="skill-list">
-        <li class="skill-item">Python</li>
-        <li class="skill-item">C/C++</li>
-        <li class="skill-item">Java</li>
-        <li class="skill-item">SQL</li>
-        <li class="skill-item">MongoDB</li>
-      </ul>
+
+<!-- EXPERIENCE -->
+
+<section id="experience" class="section-space experience-section">
+
+    <div class="section-heading">
+
+        <span class="section-number">03 / PROFESSIONAL JOURNEY</span>
+
+        <h2>Where I've gained experience<span>.</span></h2>
+
     </div>
-    <div class="skill-card">
-      <h4>Web</h4>
-      <ul class="skill-list">
-        <li class="skill-item">HTML5 / CSS3</li>
-        <li class="skill-item">Django</li>
-        <li class="skill-item">JavaScript (Basic)</li>
-        <li class="skill-item">REST APIs</li>
-      </ul>
+
+    <div class="experience-list">
+
+        <!-- EXPERIENCE 1 -->
+
+        <article class="experience-card glassy-box">
+
+            <div class="experience-top">
+
+                <div>
+                    <span class="small-label">FULL STACK DEVELOPMENT INTERN</span>
+                    <h3>Coolman Innovation</h3>
+                    <p>Bengaluru, India</p>
+                </div>
+
+                <span class="experience-date">
+                    June 2025 – December 2025
+                </span>
+
+            </div>
+
+            <p>
+                Gained practical exposure to full-stack application
+                development while working on a Student Management
+                Application. Focused mainly on backend development,
+                API implementation, and database integration.
+            </p>
+
+            <ul>
+                <li>Worked on backend application development.</li>
+                <li>Developed and explored REST API functionality.</li>
+                <li>Worked with database integration and application logic.</li>
+                <li>Gained exposure to full-stack development workflows.</li>
+            </ul>
+
+            <div class="about-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>Backend Development</span>
+                <span>REST APIs</span>
+            </div>
+
+        </article>
+
+
+        <!-- EXPERIENCE 2 -->
+
+        <article class="experience-card glassy-box">
+
+            <div class="experience-top">
+
+                <div>
+                    <span class="small-label">WEB DEVELOPMENT INTERN</span>
+                    <h3>CodeBind Technologies</h3>
+                    <p>Trichy, India</p>
+                </div>
+
+                <span class="experience-date">
+                    June 2026 
+                </span>
+
+            </div>
+
+            <p>
+    Gained practical experience in web development using Python and Django. Explored backend development, responsive web components, API integration, and database connectivity through hands-on learning.
+</p>
+
+            <div class="about-tags">
+    <span>Python</span>
+    <span>Django</span>
+    <span>Web Development</span>
+    <span>API Integration</span>
+</div>
+
+        </article>
+
     </div>
-    <div class="skill-card">
-      <h4>Tools</h4>
-      <ul class="skill-list">
-        <li class="skill-item">Git & GitHub</li>
-        <li class="skill-item">VS Code</li>
-        <li class="skill-item">Figma</li>
-        <li class="skill-item">Linux</li>
-      </ul>
-    </div>
-  </div>
+
 </section>
 
 
+<!-- PROJECTS -->
 
-<section id="contact" class="contact-frame fade-in">
-   <div class="contact-glass-frame"></div>
-    <h2>Contact</h2>
-    <p><strong>Email:</strong> yuvaravanan@gmail.com</p>
-    <p><strong>GitHub:</strong> <a href="https://github.com/yuvathaarani">github.com/yuvathaarani</a></p>
-    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yuvathaarani-ravanan-376b01313">linkedin.com/in/yuvathaarani</a></p>
+<section id="projects" class="project-section section-space">
+
+    <div class="section-heading project-heading">
+
+        <div>
+            <span class="section-number">04 / FEATURED PROJECTS</span>
+            <h2>Turning ideas into applications<span>.</span></h2>
+        </div>
+
+        <p>
+            Practical projects that reflect my learning,
+            development experience, and interest in technology.
+        </p>
+
+    </div>
+
+
+    <div class="project-grid">
+
+        <!-- WEATHER APP -->
+
+        <a href="https://weather-app-1-d3ua.onrender.com"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+            <article class="card project-card weather-card glow-trigger">
+
+                <div class="project-topline">
+                    <span>01</span>
+                    <span>WEB APPLICATION</span>
+                </div>
+
+                <div class="project-visual weather-visual">
+                    <div class="weather-sun"></div>
+                    <div class="weather-cloud cloud-one"></div>
+                    <div class="weather-cloud cloud-two"></div>
+                    <span class="weather-degree">24°</span>
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Weather Application</h3>
+
+                        
+<p>
+    A weather application built using Django and JavaScript with OpenWeather API integration. It provides real-time weather details such as temperature, humidity, wind speed, and weather conditions based on the selected city.
+</p>
+
+
+                    <div class="project-bottom">
+                        <span class="project-type">
+                            Python · Django · JavaScript · API
+                        </span>
+                        <span class="project-arrow">↗</span>
+                    </div>
+
+                    <span class="project-status">
+                    Real-Time Weather
+                </span>
+
+
+                </div>
+
+            </article>
+
+        </a>
+
+
+        <!-- STUDENT MANAGEMENT -->
+
+        <a href="https://hostel-student-tracking-backend.onrender.com/swagger/index.html"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-link">
+
+
+        <article class="card project-card student-card glow-trigger">
+
+            <div class="project-topline">
+                <span>02</span>
+                <span>BACKEND DEVELOPMENT</span>
+            </div>
+
+            <div class="project-visual student-visual">
+
+                <div class="code-window">
+
+                    <div class="code-window-top">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="code-lines">
+                        <span class="code-line line-one"></span>
+                        <span class="code-line line-two"></span>
+                        <span class="code-line line-three"></span>
+                        <span class="code-line line-four"></span>
+                    </div>
+
+                    <div class="api-label">REST API</div>
+
+                </div>
+
+            </div>
+
+            <div class="project-content">
+
+                <h3>Student Management Application</h3>
+
+                <p>
+    A backend-focused student management application developed with REST APIs for creating, viewing, updating, and deleting student records. Used Swagger for API documentation and testing. The frontend is currently under development.
+</p>
+
+                <div class="project-bottom">
+                    <span class="project-type">
+                        C# · .NET · REST API · Swagger
+                    </span>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <span class="project-status">
+                    Backend Development
+                </span>
+
+            </div>
+
+        </article>
+        </a>
+
+        <!-- AI SMART GYM -->
+
+        <article class="card project-card gym-card glow-trigger">
+
+            <div class="project-topline">
+                <span>03</span>
+                <span>AI-POWERED WEB APPLICATION</span>
+            </div>
+
+            <div class="project-visual gym-visual">
+
+                <div class="gym-orbit orbit-one"></div>
+                <div class="gym-orbit orbit-two"></div>
+                <div class="gym-core">AI</div>
+
+                <span class="gym-symbol symbol-one">✦</span>
+                <span class="gym-symbol symbol-two">+</span>
+                <span class="gym-symbol symbol-three">⌁</span>
+
+            </div>
+
+            <div class="project-content">
+
+                <h3>AI-Based Smart Gym Management System</h3>
+
+                <p>
+    An independently initiated gym management application built using Python and Django to manage members, trainers, memberships, payments, and attendance. Integrated Google Gemini API to provide personalized workout and diet recommendations based on fitness goals.
+</p>
+
+                <div class="project-bottom">
+                    <span class="project-type">
+                        Python · Django · PostgreSQL · Gemini API
+                    </span>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <span class="project-status">
+                    Personal Project | In Development
+                </span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education" class="section-space education-section">
+
+    <div class="section-heading">
+
+        <span class="section-number">05 / EDUCATION</span>
+
+        <h2>My academic background<span>.</span></h2>
+
+    </div>
+
+    <article class="education-card glassy-box">
+
+        <span class="small-label">UNDERGRADUATE DEGREE</span>
+
+        <h3>Bachelor of Engineering</h3>
+
+        <h4>Computer Science and Engineering</h4>
+
+        <p>
+            MIET Engineering College
+        </p>
+
+        <div class="education-details">
+            <span>2023 – 2027</span>
+            <span>Final-Year Student</span>
+        </div>
+
+    </article>
+
+</section>
+
+
+<!-- CERTIFICATIONS & LEARNING -->
+
+<section id="certifications" class="section-space certification-section">
+
+    <div class="section-heading">
+
+        <span class="section-number">06 / LEARNING & DEVELOPMENT</span>
+
+        <h2>Building my foundation<span>.</span></h2>
+
+    </div>
+
+    <article class="certification-card glassy-box">
+
+        <span class="small-label">COURSE COMPLETION</span>
+
+        <h3>Python Programming</h3>
+
+        <p>
+            Completed a six-month online Python programming course at Z2Life Tech & Education Institute.
+            Developed a foundation in Python programming, including data types, control flow, functions, and object-oriented programming concepts.
+        </p>
+
+        <div class="about-tags">
+            <span>Python Fundamentals</span>
+            <span>Functions</span>
+            <span>OOP Concepts</span>
+        </div>
+
+    </article>
+
+</section>
+
+
+<!-- WHAT I BRING -->
+
+<section class="section-space strengths-section">
+
+    <div class="section-heading">
+
+        <span class="section-number">07 / MY APPROACH</span>
+
+        <h2>What I bring to the table<span>.</span></h2>
+
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h4>Problem Solving</h4>
+            <p>
+                I enjoy understanding problems and developing
+                practical solutions through programming.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h4>Learning Mindset</h4>
+            <p>
+                I continuously explore new technologies and
+                improve my development skills.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h4>Practical Development</h4>
+            <p>
+                I enjoy working on projects that help me apply
+                technical concepts to real applications.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h4>Adaptability</h4>
+            <p>
+                I'm comfortable learning new tools, exploring
+                different approaches, and improving through feedback.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact-frame section-space">
+
+    <div class="contact-glass-frame"></div>
+
+    <span class="section-number">08 / GET IN TOUCH</span>
+
+    <h2>Let's build something<br><span>meaningful together.</span></h2>
+
+    <p class="contact-description">
+        I'm actively looking for entry-level opportunities
+        where I can contribute, learn from experienced developers,
+        and grow as a software developer.
+
+        Have an opportunity or project in mind?
+        Let's connect!
+    </p>
+
+    <a href="mailto:yuvaravanan@gmail.com" class="contact-button">
+        Get in Touch ↗
+    </a>
+
+    <div class="contact-links">
+
+        <a href="mailto:yuvaravanan@gmail.com">
+            Email
+        </a>
+
+        <a href="https://github.com/yuvathaarani"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+
+        <a href="https://www.linkedin.com/in/yuvathaarani-ravanan-376b01313"
+           target="_blank"
+           rel="noopener noreferrer">
+            LinkedIn ↗
+        </a>
+
+    </div>
+
 </section>
 
 {% endblock %}

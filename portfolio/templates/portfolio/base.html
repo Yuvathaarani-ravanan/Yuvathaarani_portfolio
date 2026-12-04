@@ -1,64 +1,260 @@
+
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>Yuvathaarani | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Yuvathaarani Ravanan - Python, Django and Full Stack Developer Portfolio">
+
+    <meta name="author" content="Yuvathaarani Ravanan">
+
+    <title>Yuvathaarani Ravanan | Python & Django Developer</title>
+
+    <!-- Main CSS -->
     <link rel="stylesheet" href="{% static 'portfolio/css/styles.css' %}">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 </head>
+
 <body>
-    <div class="particle-background">
-  <span class="particle" style="--i:11;"></span>
-  <span class="particle" style="--i:12;"></span>
-  <span class="particle" style="--i:13;"></span>
-  <span class="particle" style="--i:14;"></span>
-  <span class="particle" style="--i:15;"></span>
-  <span class="particle" style="--i:16;"></span>
-  <span class="particle" style="--i:17;"></span>
-  <span class="particle" style="--i:18;"></span>
-  <span class="particle" style="--i:19;"></span>
-  <span class="particle" style="--i:20;"></span>
-</div>
-    <div class="particle-bg"></div>
-    <div class="animated-network"></div>
 
-    <header class="hero">
-    <nav class="fixed-nav">
-        <h1 class="logo">Yuvathaarani Ravanan</h1>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <!-- Background Effects -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="grid-background"></div>
 
-    <div class="intro-text enhanced-hero">
-        <h2 class="hero-heading">Hi, I'm <span class="highlight">Yuvathaarani</span></h2>
-        <p class="hero-subheading">Aspiring Python Developer | Web Developer | Tech Enthusiast</p>
-        <div class="hero-buttons">
-            <a href="#contact" class="btn pulse">✨ Let's Connect</a>
-            <a href="{% static 'portfolio/files/Yuvathaarani_Resume.pdf' %}" class="btn glass-btn" download>
-                📄 Download Resume
+
+    <!-- =========================
+         HEADER / HERO SECTION
+    ========================== -->
+
+    <header class="hero" id="home">
+
+        <!-- Navigation Bar -->
+        <nav class="fixed-nav">
+
+            <a href="#home" class="logo">
+                Yuvathaarani <span>Ravanan</span>
             </a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+
+        <!-- Hero Content -->
+        <div class="intro-text enhanced-hero">
+
+            <div class="hero-label">
+                <span class="status-dot"></span>
+                OPEN TO ENTRY-LEVEL OPPORTUNITIES
+            </div>
+
+
+            <p class="hero-overline">
+                HELLO, I'M
+            </p>
+
+
+            <h1 class="hero-heading">
+                Yuvathaarani
+                <span class="highlight">Ravanan.</span>
+            </h1>
+
+
+            <h2 class="hero-role">
+                Python & Django Developer
+                <span>|</span>
+                Full Stack Developer
+            </h2>
+
+
+            <p class="hero-subheading">
+                A final-year Computer Science Engineering student
+                passionate about building web applications using
+                Python, Django and modern web technologies.
+                I enjoy developing practical solutions and turning
+                ideas into functional applications.
+            </p>
+
+
+            <!-- Technical Skills -->
+            <div class="hero-tech-stack">
+
+                <span>PYTHON</span>
+                <span>DJANGO</span>
+                <span>HTML & CSS</span>
+                <span>JAVASCRIPT</span>
+                <span>SQL</span>
+
+            </div>
+
+
+            <!-- Hero Buttons -->
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn pulse">
+                    View My Projects ↗
+                </a>
+
+                <a href="#contact" class="btn glass-btn">
+                    Contact Me
+                </a>
+
+                <a href="{% static 'portfolio/files/Yuvathaarani_Resume.pdf' %}"
+                   class="resume-link"
+                   download>
+                    Download Resume ↓
+                </a>
+
+            </div>
+
+
+            <!-- Personal Details -->
+            <div class="hero-bottom-note">
+
+                <span>INDIA</span>
+
+                <span class="note-divider"></span>
+
+                <span>B.E. COMPUTER SCIENCE</span>
+
+                <span class="note-divider"></span>
+
+                <span>GRADUATING 2027</span>
+
+            </div>
+
         </div>
-    </div>
-
-   <div class="wave-divider">
-    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
-        <path d="M0,0 C300,100 900,0 1200,100 L1200,0 L0,0 Z" fill="#ffffff"></path>
-    </svg>
-</div>
-
-</header> 
 
 
-    {% block content %}{% endblock %}
+        <!-- Decorative Elements -->
+        <div class="hero-decoration">
+
+            <span class="decoration-circle"></span>
+
+            <span class="decoration-circle circle-two"></span>
+
+            <span class="decoration-ring"></span>
+
+        </div>
+
+
+        <!-- Layered SVG Wave -->
+        <div class="wave-divider">
+
+            <svg viewBox="0 0 1440 220"
+                 preserveAspectRatio="none"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+
+                    <linearGradient id="waveGradient"
+                                    x1="0%" y1="0%"
+                                    x2="100%" y2="100%">
+
+                        <stop offset="0%" stop-color="#a78bfa"/>
+                        <stop offset="100%" stop-color="#c4b5fd"/>
+
+                    </linearGradient>
+
+
+                    <linearGradient id="waveGradientTwo"
+                                    x1="0%" y1="0%"
+                                    x2="100%" y2="0%">
+
+                        <stop offset="0%" stop-color="#c4b5fd"/>
+                        <stop offset="100%" stop-color="#ddd6fe"/>
+
+                    </linearGradient>
+
+                </defs>
+
+
+                <path
+                    d="M0,95 C240,180 420,10 700,90
+                       C980,170 1190,35 1440,100
+                       L1440,220 L0,220 Z"
+                    fill="url(#waveGradient)"
+                    opacity="0.16"
+                />
+
+
+                <path
+                    d="M0,135 C260,55 440,190 720,125
+                       C1000,60 1200,180 1440,110
+                       L1440,220 L0,220 Z"
+                    fill="url(#waveGradientTwo)"
+                    opacity="0.25"
+                />
+
+
+                <path
+                    d="M0,165 C280,110 480,205 740,155
+                       C1000,105 1210,190 1440,145
+                       L1440,220 L0,220 Z"
+                    fill="var(--bg)"
+                />
+
+            </svg>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
 
     <footer>
-        <p>&copy; 2025 Yuvathaarani. Designed with passion 💙</p>
+
+        <p>
+            © 2026 Yuvathaarani Ravanan.
+            Built with curiosity and code.
+        </p>
+
+        <a href="#home">
+            Back to top ↑
+        </a>
+
     </footer>
- <script src="{% static 'portfolio/js/animations.js' %}"></script>
+
+
+
+    <!-- JavaScript -->
+    <script src="{% static 'portfolio/js/animations.js' %}"></script>
+
 </body>
+
 </html>
