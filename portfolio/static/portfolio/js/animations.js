@@ -80,16 +80,18 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    navLinks?.classList.remove("open");
+    if (navLinks) {
+    navLinks.classList.remove("open");
+}
 
-const menuButton = nav.querySelector(".menu-toggle");
+const menuButton = nav?.querySelector(".menu-toggle");
 if (menuButton) {
     menuButton.innerHTML = "☰";
     menuButton.setAttribute("aria-expanded", "false");
 }
 
-    // -----------------------------------------------------
-    // Scroll reveal animation
+        // -----------------------------------------------------
+    // Smooth scroll reveal animation
     // -----------------------------------------------------
     const revealTargets = document.querySelectorAll(
         ".section-heading, .about-container, .skill-card, " +
@@ -112,14 +114,19 @@ if (menuButton) {
                 });
             },
             {
-                threshold: 0.12,
-                rootMargin: "0px 0px -35px 0px"
+                threshold: 0.08,
+                rootMargin: "0px 0px -20px 0px"
             }
         );
 
-        revealTargets.forEach((element) => revealObserver.observe(element));
+        revealTargets.forEach((element) => {
+            revealObserver.observe(element);
+        });
+
     } else {
-        revealTargets.forEach((element) => element.classList.add("is-visible"));
+        revealTargets.forEach((element) => {
+            element.classList.add("is-visible");
+        });
     }
 
     // -----------------------------------------------------
